@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.log
+*.tmp
+.cache/
+
+# Compiled MPI executables
+mpi_programs/1A
+mpi_programs/1B_block
+mpi_programs/1B_nonb
+mpi_programs/1C
+mpi_programs/2A
+mpi_programs/2B
+mpi_programs/2C

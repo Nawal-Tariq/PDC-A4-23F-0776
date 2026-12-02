@@ -197,6 +197,3 @@ PDC-A4-23F-0776/
 
 ---
 
-## Commit History
-
-Changes to this project should be committed incrementally as meaningful work is completed. The repository history will show the actual development progress.

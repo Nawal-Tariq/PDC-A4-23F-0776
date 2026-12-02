@@ -142,7 +142,7 @@ All plots are saved under `figures/`:
 
 ---
 
-## Analysis (≥ 250 words)
+## Analysis 
 
 The selected workload is Monte-Carlo estimation of π. It is suitable for parallel processing because each sample can be generated and tested independently. The total number of samples is divided among processes, and their partial results are combined to estimate π.
 
